@@ -1,0 +1,4 @@
+123 TU 456;Peugeot 208;Économique;5;100.0
+234 TU 567;Toyota Corolla;Classique;5;130.0
+345 TU 678;BMW Série 3;Luxe;5;200.0
+

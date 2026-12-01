@@ -1,0 +1,4 @@
+1;Ahmed Ben Ali;22123456;Peugeot 208;5;475
+2;Sara Trabelsi;55123456;BMW Série 3;8;16001;
+3;may zine;20249015;Renault Clio;6;627.0 DT
+
